@@ -1,0 +1,53 @@
+Asynchronous in java script
+==========================
+--> making a way for other to function execute.
+
+-->to create Asynchronous function we have to use two methods
+1)winodw.setTimeOut( cbf , delay-time )
+2)winodw.setInterval( cbf , delay-time  )
+
+-->present inside winodw object
+
+promise in java script (imp)
+=============================
+-->it is object.
+-->it is used to look after Asynchronous function.
+
+three phase
+==========
+pending phase             --> we don't promise is resolve or reject
+resolve/fulfill phase     --> when Asynchronous function is successfull 
+                          --> it will accept .then(cbf)
+
+reject phase              --> when Asynchronous function is not successfull
+                          --> it will accept .catch(cbf)
+
+synatx:-
+
+new Promise((resolve , reject) => {
+         -- Asynchronous function ---
+})
+.then(cbf)
+.catch(cbf)
+
+//promise chaining
+-->useing multiple .then() and .catch() method
+
+how to avoid promise chaining
+===========================
+use async and await keyword
+
+string and string methods
+=========================
+-->any sequence of characthers which are enclosed with "" , '' , `` (back-tick)
+
+-->two ways
+1)literal way
+
+ eg: let str = "hello"
+     console.log(str)
+
+2)by using new keyword
+
+eg:-  let str1 = new String("hello")
+      console.log(str1)

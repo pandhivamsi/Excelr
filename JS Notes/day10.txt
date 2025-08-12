@@ -1,0 +1,132 @@
+callBack functions
+==================
+
+Asynchronous 
+  -->used to achive multiplr task.
+
+  -->differenct ways
+  1)callBack functions
+  2)setTimeOut
+  3)setInterval
+  4)promise and async and await
+
+1)callBack functions
+-->passing function has an argument
+-->it is old way to achive Asynchronous function
+-->if we create callBack function it leds to callBack Hell
+
+dis-adenatage:-
+-->difficult to understand
+-->hard coding
+
+=======================================================
+
+Call() Apply() Bind() method in js
+-->it is taking an data from the another object
+
+=======================================================
+
+generator function
+==================
+-->it is a special type of function which can be executed(play) anytime and 
+   it can be pause at anytime.
+
+-->yield() --> used to pause the function
+-->next()  --> used to resume/play the function
+
+-->boolean value --> to ckeck weather function is executed or not
+
+--> value --> used to print the value of an function
+
+synatx:-
+
+function*  demo()
+{
+       yield 1;
+       .
+       .
+       .
+}
+let res = demo()
+res.next() // {value : , done : boolean value}
+
+adenatage:-
+ used to achive infinte loop
+
+//storage (local storage and session storage)
+//  api
+
+api
+===
+-->it is used to establish communication between two application.
+
+two types of web-apis
+=====================
+1)SOAP  (simple object access protocol)
+-->it uses protocol based api
+-->uses XML for sending and receiving the data
+-->uses only XML
+
+2)REST (representable state tramsfer) (imp)
+-->it is architecture based api
+-->REST uses http based to send and receive an data
+    http method (GET , POST , PUT , DELETE)
+-->used http along with json data and XML data
+
+JSON (java scrpit object notation)
+====================================
+-->it is not a library , framework , programming langauage
+-->it is a plain text file where data will be stored in the from key and value pair.
+   all the keys should be enclosed with double quote and value are nothing but data type
+-->data-type are not allowd used to create json they are undefined , function , bigint
+
+two method of JSON
+==================
+JSON.stringify()
+ -->used to convert object into JSON format.
+
+JSON.parse()
+  -->used to convert JSON object to normal object
+
+how to create a JSON
+====================
+
+step 1: create a .json file
+
+step 2 : in .json file create a data in the form of key and value pair 
+         where all the keys should be enclosed with double quote.
+         has a value avoid using undefined , function and bigint data type
+    
+step 3 : whenever we create more than one object it should be wrap inside an array
+         (arry of object)
+
+
+ways to fetch the JSON api
+1)fetch() method
+2)AJAX techinque
+3)axios
+
+
+1)fetch() method
+-->it is a method present inside window object.
+-->fetch() is nothing but it is a promise (use .then() and .catch()).
+
+synatx:-
+
+window.fetch("url")            url --> json
+.then()        --> we are converting array buffer to json() format
+.then()        --> it will iterate array of object using map()
+.catch()
+
+ array buffer --> will be only understood by machines/browser
+
+
+HTTP response status codes
+
+HTTP response status codes indicate whether a specific HTTP request has been successfully completed. Responses are grouped in five classes:
+
+Informational responses (100 – 199)
+Successful responses (200 – 299)
+Redirection messages (300 – 399)
+Client error responses (400 – 499)
+Server error responses (500 – 599)

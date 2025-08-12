@@ -1,0 +1,16 @@
+    section ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 292px;
+    padding-right: 218px;
+    }
+
+    #signup{
+        visibility: hidden;
+    }
+
+    #login{
+        visibility: hidden;
+    }

@@ -1,0 +1,107 @@
+#main{
+    /* border: 2px solid; */
+    position: relative;
+    top: 50px;
+    height: 90vh;
+    background-image: url("../image/1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#main p{
+    padding-top: 385px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 400;
+    color: #1d1d1f;
+}
+
+#main button{
+    text-align: center;
+    margin-top: 21px;
+    margin-left: 467px;
+    padding: 10px 35px;
+    border-radius: 980px;
+    font-size: 17px;
+    font-weight: 400;
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+}
+
+#main, #main button:hover{
+    cursor: pointer;
+}
+
+#main1{
+    /* border: 3px solid blue; */
+    height: 90vh;
+    background-image: url("../image/2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin-top: 63px;
+}
+
+#main1 button{
+    margin-top: 440px;
+    margin-left: 578px;
+    padding: 13px 25px;
+    border-radius: 50px;
+    border: none;
+    font-size: 17px;
+    font-weight: 400;
+    color: #1d1d1f;
+}
+
+#main1, #main1 button:hover{
+    cursor: pointer;
+}
+
+#main2{
+    /* border: 3px solid blue; */
+    margin-top: 18px;
+    height: 95vh;
+    background-image: url("../image/3.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#main2 p{
+    padding-top: 10px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 400;
+    color: #1d1d1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#main2 h2{
+    padding-top: 358px;
+    font-size: 52px;
+    font-weight: 600;
+    color: #1d1d1f;
+    text-align: center;
+}
+
+#main2 button{
+    margin-top: 20px;
+    margin-left: 546px;
+    padding: 12px 25px;
+    border-radius: 50px;
+    border: none;
+    font-size: 17px;
+    font-weight: 400;
+    background-color: #0071e3;
+    color: #fff;
+}
+
+#main2, #main2 button:hover{
+    cursor: pointer;
+}

@@ -1,0 +1,9 @@
+#demo{
+    border: 5px solid;
+    height: 500px;
+    background-image: linear-gradient(to bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.9)),url("https://images.pexels.com/photos/414612/pexels-photo-414612.jpeg?cs=srgb&dl=pexels-souvenirpixels-414612.jpg&fm=jpg");
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-position: center center;
+    object-fit: cover;
+}

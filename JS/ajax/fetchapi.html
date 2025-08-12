@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Fetch API AJAX Example</h2>
+    <button id="fetchbtn">Fetch Data</button>
+    <pre id="output"></pre>
+
+    <script>
+        document.getElementById("fetchbtn").addEventListener('click',()=>{
+            fetch("https://pixabay.com/api/?key=51124804-faaad9f94512ff716410ccba5&q=yellow+flowers&image_type=photo&pretty=true")
+            .then(function(response){
+                return response.json()
+            })
+            .then((data)=>{
+                document.getElementById('output').textContent=JSON.stringify(data,null,2);
+            })
+            .catch((error)=>{
+                console.error('Error:',error)
+            })
+        })
+    </script>
+</body>
+</html>

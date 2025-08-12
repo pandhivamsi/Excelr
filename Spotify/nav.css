@@ -1,0 +1,289 @@
+@import url("./footer.css");
+@import url("./modal.css");
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+header {
+  background-color: black;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  padding-bottom :15px;
+}
+
+.logo svg {
+  height: 30px;
+  fill: #fff;
+  padding-left: 42px;
+  cursor: pointer;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding-right: 54px;
+
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+  font-size: 16px;
+}
+
+ .nav-links li a:hover{
+    color: #1ed760;
+}
+
+.divider {
+  color: #fff;
+}
+
+#section1{
+    height: 87vh;
+    position: relative;
+    background-color: rgb(180, 155, 200);
+}
+
+#section1 h1{
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+    padding-top: 114px;
+    font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+}
+
+#section1 h2{
+    font-size: 24px;
+    text-align: center;
+    margin:30px 0px;
+    font-weight: 400;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+}
+
+#section1 button{
+    text-align: center;
+    margin-top: 21px;
+    margin-left: 518px;
+    padding: 16px 26px;
+    border-radius: 980px;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#section1 button:hover{
+   transform: scale(1.05);
+}
+
+#section1 p{
+    text-align: center;
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 40px;
+    right: 339px;
+    position: relative;
+    padding-left: 584px;
+    width: 100%;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+}
+
+#section2{
+    height: 87vh;
+    position: relative;
+    background-color: #fff;
+}
+
+#section2 h2{
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+    padding-top: 60px;
+    font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+}
+
+#section2 ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+#section2 ul li img{
+    width: 142px;
+    height: 142px;
+    flex-grow: 1;
+    margin: 0px auto 40px;
+    display: block;
+}
+
+#section2 ul li h2{
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 21px;
+    padding: 0px;
+    line-height: 1.3em;
+}
+
+#section2 ul li p{
+    line-height: 1.5;
+    font-size: 16px;
+    padding: 0px;
+    font-weight: 400;
+    text-align: center;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+}
+
+#section3{
+    height: 108vh;
+    position: relative;
+    background-color: #f9f9f9;
+}
+
+#section3 h2{
+    text-align: center;
+    padding-top: 87px;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+#section3 h3{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 59px;
+}
+
+#dropdown {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0;
+  border: 2px solid #f9f9f9;
+  list-style: none;
+  background-color: #fff;
+}
+
+#dropdown li + li {
+  border-top: 2px solid #f9f9f9;
+}
+
+#dropdown li details summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 26px 30px;
+  position: relative;
+}
+
+#dropdown li details summary svg {
+  transition: transform 0.3s ease;
+}
+
+#dropdown li details[open] summary svg {
+  transform: rotate(0deg); /* points up when open */
+}
+
+#dropdown li details summary svg {
+  transform: rotate(180deg); /* default: points down */
+  width: 24px;
+  height: 24px;
+}
+
+#dropdown li details p {
+  padding: 0 30px 26px;
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  padding-top: 10px;
+}
+
+#dropdown li details summary:hover 
+{
+    background-color: #f9f9f9;
+    text-decoration: underline;
+}
+
+#dropdown li details[open] > summary 
+{
+    background-color: #f9f9f9;
+}
+
+#section4{
+    height: 87vh;
+    position: relative;
+    background-color: rgb(180, 155, 200);
+}
+
+#section4 h1{
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+    padding-top: 114px;
+    font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+}
+
+#section4 h2{
+    font-size: 24px;
+    text-align: center;
+    margin:30px 0px;
+    font-weight: 400;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+}
+
+#section4 button{
+    text-align: center;
+    margin-top: 21px;
+    margin-left: 518px;
+    padding: 16px 26px;
+    border-radius: 980px;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#section4 button:hover{
+   transform: scale(1.05);
+}
+
+#section4 p{
+    text-align: center;
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 40px;
+    right: 339px;
+    position: relative;
+    padding-left: 584px;
+    width: 100%;
+    font-family: SpotifyMixUI,CircularSp-Arab,CircularSp-Hebr,CircularSp-Cyrl,CircularSp-Grek,CircularSp-Deva, sans-serif;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./register.css">
+</head>
+<body>
+    <h1 style="color: brown; text-align: center;">Employee Management System</h1>
+    <div class="navbar">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+           <a href="register.html">Register</a>
+        </div>
+    <h2 style="text-align: center;">Employee Registeration Form</h2>
+    <form action="" method="post">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name"> <br><br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password"><br><br>
+            <label>Gender:</label>
+            <span style="margin-right: 20px;">
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            </span>
+            <span style="margin-right: 20px;">
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            </span><br><br>
+            <label for="mobile">Phone:</label>
+            <input type="phone" name="phone" id="phone"> <br><br>
+            <label for="address">Adress:</label>
+            <input type="text" name="address" id="address"> <br><br>
+            <button type="submit">Register</button>
+        </form>
+</body>
+</html>

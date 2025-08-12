@@ -1,0 +1,89 @@
+Nested function
+===============
+-->a function inside an another function is called Nested function.
+
+eg:-
+function outer()
+{
+    console.log("iam outer function")
+    function inner()
+    {
+        console.log("iam inner function)
+    }
+    inner()
+}
+outer()
+
+1)lexical scope / scope chain
+--> the ability of an js engine search for an variable in 
+    local scope if it is not present in local scope
+     it will start searching in global scope
+
+2)clouser
+--->the biniding of child function lexical scope to
+    the parent function.
+
+dis-adventage 
+=============
+-->memory wastage
+
+
+clouser (copye of parent fun) ---reference adreess --> child fun
+
+:- whenever we call child function clouser will be created in 
+   the heap area and child fun will holds reference address of clouser
+   so how many times we call child fun that many times clouser will 
+   be created in a heap area that leads memory wastage.
+
+IIFE (immediate invoking function expression)
+=============================================
+-->an IIFE function has been called immediately once the function object is created.
+
+synatx:- 
+
+(expression)()
+
+  
+(function()             ==> treat entire function has expression by giving () and call the function by adding one more ()
+{
+    console.log("hello")
+})();
+
+(() => console.log("hello"))();
+
+let demo = (() => {
+                    return "hello"
+                })();
+
+
+(function demo()
+{
+    console.log("hello")
+})();
+
+//IIFE will be used for async and await
+
+note:- mostly IIFE will be used in jquery.
+
+adventage:-
+   -->it is used to prevent global pollute name space.
+       (in js we should avoid using global scope)
+
+ we could use the IIFE pattern, which is better than using a function declaration 
+ or a function expression because it ensures that the code is only run here and once.
+
+ DOM in js (imp)
+ ==============
+ -->it is an object.
+ -->DOM is an api provided by window.
+ -->it is having an root element called document
+ -->life span :- untill the page re-loads.
+ -->DOM is used to created an element , update/modify an element , 
+    delete an element and provide css for an element.
+
+how created a DOM tree / convert html code into dom tree
+
+methods of dom
+==============
+1)direct access method
+2)in-direct access method (imp)

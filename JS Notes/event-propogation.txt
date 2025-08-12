@@ -1,0 +1,20 @@
+Event-Propogation (imp)
+==================
+-->it is a flow of an Event.
+
+-->three phase
+1)capturing  :- it will start from the top of dom tree and reaches untill to the
+                bottom of an dom tree (target)
+                -->top to bottom approuch
+2)target     :- it is an Event.
+3)bubbling    :- it will start from the bottom of the dom tree and reaches untill
+                 to the top of the dom tree.
+                 -->bottom to top approuch
+
+
+addEventLister("event-name" , cbf , boolean)
+
+boolean 
+true --> capturing
+  
+false  --> bubbling  (default value)

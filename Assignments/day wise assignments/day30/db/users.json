@@ -1,0 +1,19 @@
+{
+  "user": [
+    {
+      "name": "Vamsi",
+      "id": "1",
+      "role": "Senior Developer"
+    },
+    {
+      "name": "Lenin",
+      "id": "2",
+      "role": "Auto Tester"
+    },
+    {
+      "name": "Yella",
+      "id": "3",
+      "role": "Sr Devops"
+    }
+]
+}

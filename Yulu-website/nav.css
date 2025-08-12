@@ -1,0 +1,55 @@
+@import url("./section.css");
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1111;
+  transition: background-color 0.3s ease
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 9px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  padding-bottom :15px;
+  position: fixed;
+  z-index: 3;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 42px;
+  align-items: center;
+  padding-left: 273px;
+
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+  font-size: 16px;
+}
+
+ .nav-links li a:hover{
+    color: #00dcf7 !important;
+}
+
+header.active{
+      background: #ffffff;
+      border-bottom: 1px solid #eee;
+}
+

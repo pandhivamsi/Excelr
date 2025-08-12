@@ -1,0 +1,280 @@
+java-script
+===========
+
+programming language
+1)interpreted programming language / scripted programming language 
+   java script , python
+
+2)compailed programming language
+   c , c++ , c# , java , .net 
+
+client-side programming language
+   --> any programming language which runs on the browser.
+        java script
+
+server-side programming language
+  --> any programming language which runs out the browser.
+      c , c++ , c# , java , python , .net  , node.js
+
+History of java script
+======================
+-->in 1995 by a brendean eich working in company called netscape.
+
+
+---> java script ---> mocha --> live-script --> ECMA-script
+
+--> created an organization ECMA  --> look after js programming language
+
+ES-6 version (2015)
+
+
+what is java script
+-->it is a object based and object oriented programming language used to convert
+static page to dynamic page.
+
+features of java script
+=======================
+-->it is a object based and object oriented programming language.
+   object based (in java script objects are having in-built methods)
+
+   eg:- console.log("hello") // hello
+        console.log(typeof "hello")  //string
+        console.log(typeof console) //object
+
+-->it is interpreted programming language.
+-->it used just-in-time compiler (used to check to syntax error)
+-->it is case sensitive.
+   (keywords should be written in lower case)
+
+-->it is platform independent.
+   (it runs on all the browser)
+    browser         js-engine
+    chrome            v8
+    IE                chekara
+    safari            java script core.
+    MFF               spider monkey
+
+-->it is client side and server side programming language
+                          (node.js --> it is a combiation of c++ methods and chrome js engine v8)
+
+-->it is synchronous in nature  / single threaded system (only one call stack present in js)
+
+-->it is dynamic programming language  (loosely typed programming language) / not secured
+
+
+
+react.js / angular.js / vue.js / next.js --> FE.
+node.js and express.js --> severs
+mysql, mongoDB   --> data base
+
+ways of writting java script
+===========================
+two ways
+========
+1)internal way
+     -->it should be written in the same file inside a script tag (paired tag) 
+     -->should be written at the bottom the body tag.
+
+     <html>
+           <head>
+           </head>
+           <body>
+                  --->html tags<---
+
+                  <script>
+                          ---js code----
+                  </script>
+           </body>
+     </html>
+
+2)External way
+    -->step 1:- create a .js extension file
+    -->step 2:- link this .js file to .html file with the help of <script  src="path" ></script> tag
+                should be written at the bottom the body tag.
+
+    eg:-
+         create a .js extension file
+            app.js
+
+         link to .html file
+         index.html
+
+           <html>
+           <head>
+           </head>
+           <body>
+                  --->html tags<---
+
+                 <script src="./app.js"></script>
+           </body>
+     </html>
+
+
+async and defer keyword
+
+
+how java script engine works
+============================
+
+variables in java script (imp)
+===============================
+-->it is a block of memory used to store values
+-->in js variables are dynamic in nature.  (no need of mentioning data tyepes)
+
+scopes
+------
+global scope : can be decalred outside the function and it can used any where inside the
+               function
+
+local scope / scrpit scope : it can be used inside the function only.
+
+block scope : it will written inside a { }.
+
+variables are three types:-
+
+1)var
+2)let
+3)const
+
+
+features of es-6 version js
+===========================
+1)const
+2)arrow function
+3)call apply bind method
+4)promise
+5)async and await
+
+
+Tokens in java script
+======================
+-->it is smallest unit in programming language
+
+three types
+===========
+identifiers
+keywords
+literals (values / data types)
+
+identifiers
+============
+-->it is name given by programmer.
+
+rules:-
+--->should not start with numbers but it can contain a numbers.
+      eg:-  var 1 =  10; // error
+            var a1 = 10 ;// valid
+            var 1a = 10 ; // not valid
+
+--->should not start with special characthers other than $ and _.
+    eg:-
+        var * = 10; // not valid
+        var _ = 10  // valid
+        var $ = 10; // valid
+
+-->we cann't use keyword as an identifiers.
+       eg: var var = 10;   // not valid
+           var if = 10;   // not valid
+
+
+           var a1 = 10;
+           var _ = 10
+           var $ = 10
+
+keywords
+=========
+-->it is a pre-defined reserved words.
+-->it should be written in lower case.
+
+eg:- 
+   var  let const function return this if else swithch while
+         do break continue  yield async defer await console  etc...
+
+
+literals / values (data types) (imp)
+==============================
+-->it is a value used in programming language
+
+two types
+1)primitive data type /  immutable data type
+-->value in a primitive data types cann't be changed
+number
+      --> it will accept both postive and negative and decimal numbers.
+      -->range  -2^51 to +  2^51
+
+      eg:- let a = 10;
+           console.log(a) //10
+           console.log(typeof a) //number
+           console.log(typeof -10) //number
+           console.log(typeof 0.5) //number
+ 
+
+string
+      -->any sequnece of characthers which is enclosed with "" , '' , ``(back-tick)
+
+      console.log("hello")  //hello
+      console.log('hello')  //hello
+
+      console.log(typeof "hello") // string
+      console.log(typeof 'hello') //string
+      console.log(typeof `hello`)  //string
+
+      console.log('iam a developer')
+      console.log("i'm  a developer")
+
+      back-tick (``)
+      -->used to generate string in a multiple lines.
+      -->the string which has been generated using back-tick is called templet string 
+      --> templet string  is used for interpollation ${}
+
+      int a = 10;
+      int b = 20;
+      int c  = a + b ; 
+      console.log(c)  //30
+      console.log(`the sum of ${a} and ${b} = ${c}`)
+
+boolean
+      -->it is keyword 
+      -->two values (true and false).
+
+null
+      -->it is a keyword
+      -->it is an empty
+
+     eg: console.log(typeof null) // object
+
+undefined
+      -->it is a keyword
+      -->will decalre a varibale but will not assign any value for it.
+
+      let m;
+      console.log(m) //undefined
+
+bigint
+      -->it is used to cross the range of an number data type.
+
+      eg:-
+         1n
+         10n
+         100n
+         1000n
+
+
+symboll
+      -->used to provide unique value
+
+      let a = Symbol("hello")
+
+      let b = Symbol("hello")
+
+      console.log(a == b)  // false
+
+
+2)non primitive data type / mutable data type
+-->value in a non primitive data types can be changed easily.
+class
+object
+array
+functions
+maps
+sets

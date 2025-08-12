@@ -1,0 +1,1 @@
+export const CAKE_TYPE = "cake_type";

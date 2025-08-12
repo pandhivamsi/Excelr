@@ -1,0 +1,78 @@
+#section5{
+    height: 100vh;
+    position: relative;
+    background-color: #000;
+}
+
+.logo1 svg {
+  height: 31px;
+  fill: #fff;
+  padding-left: 91px;
+  cursor: pointer;
+  margin-top: 78px;
+}
+
+#list{
+    width: 77%;
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    padding-left: 250px;
+    position: relative;
+    bottom: 29px;
+}
+
+#list ul
+{
+    list-style: none;
+    padding-right: 50px;
+}
+
+#list ul li
+{
+    cursor: pointer;
+    color: #fff;
+    padding-bottom:20px
+}
+
+#heading{
+    color:#919496;
+    text-transform: uppercase;
+    padding-bottom: 16px;
+    font-size: 12px;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    line-height: 1.4;
+    letter-spacing: .08em;
+    padding-right: 32px;
+
+}
+
+#ft{
+   color: #919496 !important;
+}
+
+#ft ul li{
+    list-style: none;
+    font-size: 14px;
+    padding-right: 16px;
+    padding-right: 12px;
+    font-weight: 400;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+    cursor: pointer;
+}
+
+#ft ul{
+    display: flex;
+    margin: 170px 40px 0 0;
+    padding: 0px 0 0 102px;
+}
+
+#ft ul li:hover{
+    color: #1ed760;
+}
+
+#list ul li:hover{
+    color: #1ed760;
+}

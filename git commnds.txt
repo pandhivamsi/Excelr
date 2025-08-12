@@ -1,0 +1,11 @@
+https://github.com/pandhivamsi/JFSD.git
+
+push to master -> git push -u origin master
+commit -> git commit -m "commit message"
+untracked to tracked -> git add . (all)
+to connect your local Git repository to a remote GitHub repository. -> git remote add origin https://github.com/pandhivamsi/JFSD.git
+config user name and user email ->git config --global user.name "pandhivamsi" && git config --global user.name "pvamsi3010@gmail.com"
+
+git remote add origin https://github.com/pandhivamsi/Projects.git
+
+//uplash -07QTrP63uMSg9s9-BFLdyfpJKpADztpfGA-dPJjYbQk

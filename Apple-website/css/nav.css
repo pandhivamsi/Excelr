@@ -1,0 +1,69 @@
+@import url("./main.css");
+@import url("./section.css");
+@import url("./footer.css");
+
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+#nav{
+    /* border: 2px solid; */
+    height: 45px;
+    background-color: rgba(255, 255,255,1);
+    position: fixed;
+    width: 100%;
+    z-index: 1111;
+}
+
+#sub-nav{
+    /* border: 2px solid; */
+    height: inherit;
+    width: 70%;
+    margin: auto;
+}
+
+#sub-nav ol{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 400px;
+    background-color: rgba(0,0,0,.0);
+
+}
+
+#sub-nav ol li{
+    cursor: pointer;
+}
+
+#nav1{
+    height: 45px;
+    position: relative;
+    top: 50px;
+    background-color: rgba(255, 255,255,.8);
+}
+
+#sub-nav1{
+    height: inherit;
+    width: 62%;
+    margin: auto;
+    padding-top: 10px;
+}
+
+#sub-nav1 span{
+    font-size: 14px;
+    color: #1d1d1f;
+    font-weight: 100;
+}
+
+#sub-nav1 span a{
+    text-decoration: none;
+}

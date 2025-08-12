@@ -1,0 +1,48 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.nav{
+    box-shadow: 0 0 4px rgb(0,0,0.2);
+    /* visibility:hidden; */
+}
+
+.navbar{
+    height: 60px;
+    width: 93%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+}
+
+.navbar div img{
+    height: 2em;
+}
+
+.subNav{
+    width: 50%;
+    margin-left: 20px;
+    text-transform: capitalize;
+}
+
+.subNav ol{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.subNav ol li a{
+    text-decoration: none;
+    color: rgb(75, 85, 99);
+}
+
+.subNav ol li a:hover{
+    cursor: pointer;
+    color: rgb(19, 106, 205) !important;
+}

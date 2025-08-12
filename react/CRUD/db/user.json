@@ -1,0 +1,29 @@
+{
+  "user": [
+    {
+      "name": "Vamsi",
+      "id": "1",
+      "role": "Senior Developer"
+    },
+    {
+      "name": "Lenin",
+      "id": "2",
+      "role": "Auto Tester"
+    },
+    {
+      "name": "Yella",
+      "id": "3",
+      "role": "Sr Devops"
+    },
+    {
+      "name": "Siva T",
+      "id": "b8c4",
+      "role": "IOS Dev"
+    },
+    {
+      "id": "baec",
+      "name": "Jagadeesh",
+      "role": "Sr Devops Eng"
+    }
+  ]
+}

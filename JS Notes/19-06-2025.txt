@@ -1,0 +1,66 @@
+function expression
+===================
+-->Assining function has an value to an variable.
+-->used to perform an specfic task.
+
+-->uses return keyword.
+
+how to create function expression
+=================================
+
+let demo = function ()
+           {
+
+           }
+console.log(demo) 
+demo()
+
+function expression can't be hoisted.
+synatx
+
+
+this keyword
+=============
+-->it is an keyword
+-->will holds the memory address of an window object so this keyword
+   can access members and methods present in window object.
+
+
+adventage:-
+     --> we can achive global scope.
+
+    
+function programming
+====================
+1)HOF (higher order function)
+        a function whichn accepts another function has an argument.
+
+2)CBF  (call back function)
+        a function which is passed as an argument to HOF is called CBF
+
+-->used to perform generic task / multiple task
+
+note:-it doesn't have any synatx it can be created using function declaration 
+      or by using function expression.
+
+    
+Arrow function
+==============
+-->it was introduced in ES-6 (2015)
+-->used to reduce number of lines in a code.
+
+there are two type of returns in Arrow function
+===============================================
+1)implict return Arrow function
+    -->no need of using return keyword
+
+         _ => console.log()
+
+
+2)explict return Arrow function 
+    -->return keyword is mandatory.
+
+    let demo1 =  _ => { return "hello" }
+
+
+note :-   =>  (fat Arrow)

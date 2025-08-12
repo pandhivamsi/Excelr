@@ -1,0 +1,14 @@
+#modal{
+    display: none;
+    border: 2px solid red;
+    height: 260px;
+    width: 200px;
+    position: absolute;
+    left: 640px;
+    z-index: 1;
+    background-image: url("https://cdn.pixabay.com/photo/2025/04/30/04/43/forest-9568429_1280.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+

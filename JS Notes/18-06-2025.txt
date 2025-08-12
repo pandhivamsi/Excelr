@@ -1,0 +1,477 @@
+type-casting
+============
+-->used to convert one type data into another type.
+
+two-types of type-casting
+=========================
+1)implict type casting
+======================
+-->converting of one type of data type to another type by a js-engine.
+
+
+console.log(5 + 5) //10
+console.log(5 + "5")//55   (number data type has been converted to string)
+console.log(5 - "5") //0  (string data type has been converted to number data type)
+console.log(5 + "a") //5a   (number data type has been converted to string)
+console.log(5 - "a") // NaN (not a number) --> belongs to number data type
+                                           --> it is false 
+                                           --> 0 , null , undefined , NaN , false
+
+console.log(5 * "5")  //25
+console.log(5 * "a")  //NaN
+
+
+console.log(typeof NaN) //number
+
+2)explict type casting
+-->converting of one type of data type to another type by a programmer.
+-->in-built methods
+    Number()  //console.log(Number()) //function
+    String()
+    Boolean()
+
+console.log(5 + Number("5")) //10
+console.log(5 + String(5)) //55
+console.log(Boolean(undefined)) //false
+console.log(Boolean(NaN)) //false
+console.log(Boolean(-10)) //true
+
+hoisting
+========
+-->js engine allows a programmer to declare memebers or methods before 
+   variable declaration.
+
+console.log(typeof console.error) //function
+
+
+variable hoisting
+=================
+
+var  a = 10;  --> variable declaration
+console.log(a)  //10  --> consoling that identifier
+
+
+console.log(b)                (hoisting)
+var b = 20  //undefined
+
+
+console.log(c)                (hoisting)
+let c = 20   //reference error
+
+console.log(d)                (hoisting)
+const d = 20   //reference error
+
+temporal dead zone
+-->the time between variable declaration and variable init.
+
+note :- function can be hoisted.
+
+operators in java script
+========================
+-->it is pre-defined symboll used to perform specfic operations
+
+types of operations
+===================
+arithmetic operators
+--> + , - , * , / , % , ++ , --
+
+let a = 20;
+let b = 10;
+
+console.log(a + b);
+console.log(a - b);
+console.log(a / b);
+console.log(a % b);
+
+++ , --  (unary operator)
+---------------------------
+-->only one operand
+
+++ (incremnet)
+==============
+
+post incremnet
+==============
+-->first value will be assigned then incremneted
+let c = 10;
+console.log(c++) //10
+console.log(c++) //11
+
+pre incremnet
+-->first incremnet will done then value will be assigned
+let d = 10;
+console.log(++d) ; //11
+console.log(++d) ; //12
+
+-- decrement
+============
+
+post decrement
+==============
+-->first value will be assigned then decrement
+let c = 10;
+console.log(c--) //10
+console.log(c--) //9
+
+pre decrement
+=============
+-->first decrement will done then value will be assigned
+let d = 10;
+console.log(--d) ; //9
+console.log(--d) ; //8
+
+
+assignment operators
+-->= , += , -= , *= , /= , %=
+
+=  --> used to assign the value.  
+
+let a1 = 5;
+console.log(a1 += 5) //10
+console.log(a1 -= 5) //5
+console.log(a1 *= 5) //25
+console.log(a1 /= 5) //5
+console.log(a1 %= 5) //0
+
+relational operations
+--> < , > . <= . >= , == , === , != , !==
+
+note:- relational operators returns Boolean
+
+== , ===  (comparision)  (imp)
+
+== (will check only values not data types)
+console.log(5 == 5) //true
+console.log(5 == "5") //true
+
+=== (will check both  value and data types)
+console.log(5 === 5) //true
+console.log(5 === "5") //false
+
+logical operators
+AND (&&) ,   OR (||)   ,  NOT (!)
+
+true && true  --> true
+true && false  --> false
+false && true   -->  false
+false && false  --> false
+
+ OR (||)
+true || true  --> true
+true || false  --> true
+false || true   -->  true
+false || false  --> false
+
+ NOT (!)
+ ======
+
+ !true  --> false
+ !false  --> true
+
+ternary operators
+-->it will take three operands
+
+syntax:-
+(condition) ?  true statement : false statement
+
+let b1 = 5
+
+(b1 <= 10) ? console.log("lesser") : console.log("grater")
+
+
+conditional statements
+======================
+-->they are used to make some decision based on the condition if the condition is true
+   it will print true statement , if the condition is false it will print
+   false statement.
+
+-->simple if
+-->if - else
+--> else - if - else
+-->nested if
+-->switch statement.
+
+-->simple if
+=============
+--> it will takes only true statement.
+
+syntax:-
+
+if(condition)
+{
+    --statement--
+}
+
+eg:-
+
+let m = 5;
+
+if(m <= 10)
+{
+    console.log(`${m} is lesser`)
+}
+
+if-else statement
+================
+will accept both true and false statement.
+
+syntax:-
+
+if(condition)
+{
+    --true statement--
+}else{
+    --false statement--
+}
+
+
+let n = 5;
+if(n <= 10)
+{
+    console.log(`${n} is lesser`)
+}else{
+    console.log(`${n} is grater`)
+}
+
+else - if - else statement
+==========================
+-->it will take multiple if condition.
+
+if(condition)
+{
+    --true statement--
+}else if(condition)
+{
+    -true statement --
+}else if(condition)
+{
+    --true statement --
+}else{
+    --false statement --
+}
+
+let a1 = 100;
+let b1 = 200;
+let c1 = 300;
+
+if(a1 > b1 && a1 > c1)
+{
+    console.log(`${a1} is grater`)
+}else if(b1 > a1 && b1 && c1)
+{
+    console.log(`${b1} is grater`)
+}else{
+    console.log(`${c1} is grater`)
+}
+
+nested if
+=========
+-->it will takes one if condition inside another if condition.
+
+syntax :-
+if(condition)
+{
+    if(condition)
+    {
+            --true statement--
+    }else{
+            --false statement
+    }
+}else{
+    --false statement-
+}
+
+eg:- 
+let user = "admin";
+let password = "admin@123"
+
+if(user === "admin")
+{
+     console.log("user is valid)
+     if(password === "admin@123")
+     {
+        console.log("admin is valid")
+        console.log("login successfull")
+     }else{
+        console.log("admin is invalid")
+         console.log("login  is not successfull")
+     }
+
+}else{
+    console.log("login  is not successfull")
+}
+
+switch statement
+================
+-->it is a characther comparision.
+
+syntax:-
+
+switch(condition)
+{
+    case :
+    berak;
+    case :
+    berak;
+    default :
+}
+
+eg:-
+
+int choice = 2
+
+switch(choice)
+{
+
+    case 1 : {
+        console.log(1)
+    }
+    berak;
+    case 2 : {
+        console.log(2)
+    }
+    berak;
+    case 3 : {
+        console.log(3)
+    }
+    berak
+    default : {
+        console.log("invalid")
+    }
+
+}
+
+berak
+-->it is keyword
+-->it will transfer the control out side the condition
+
+looping statements
+===================
+-->used to iterate a set of instrutions.
+-->traversing purpose (group of data will be fetched one by one).
+
+for loop
+while loop
+do-while loop
+nested for loop
+
+for loop
+=======
+-->used to executed set of instrutions for multiple number of times untill
+   condition becomes false.
+
+syntax :- 
+ for(initlization; condition ; incr/dec)
+ {
+       --statement ---
+ }
+
+ 
+for(let i=1; 1<=5; i++)
+{
+    console.log(i)
+}
+
+while-loop
+=========
+-->it will checks the condition first.
+-->by default it has zero iteration.
+
+syntax:-
+while(condition)
+{
+    statement
+}
+
+let j = 1;
+while( j<=5 )
+{
+    console.log(j)
+    j++
+}
+
+do-while loop
+============
+--->first iteration will happen then it will checks the condition.
+-->by default it have one iteration.
+
+syntax:-
+
+do{
+    statement
+}while(condition)
+
+int m = 1
+
+do{
+    console.log(m)
+    m++
+}while(m <= 5)
+
+nested for loop
+==============
+--> one for loop inside an another for  loop
+
+syntax:-
+ for(initlization ; condition ; incr/dec)
+ {
+        for(initlization ; condition ; incr/dec)
+            {
+                 --   statement ---
+            }
+ }
+
+==========================================================
+
+functions in java script (imp)
+
+-->in js function are object.
+-->in js function are first citizens.
+
+types of function
+1)function declaration statement / named function / general function
+2)function expression
+3)function programming
+        a)HOF (higher order function)
+        b)CBF (call back function)
+4)Arrow function
+5)Nested function
+        a)lexical scope / scope chain
+        b)clouser
+6)IIFE (immediate invoking function expression)
+
+
+generator function
+curring function
+recursive function
+constructor function
+
+1)function declaration statement / named function / general function
+-->it is set of instrution / block of code used to perform
+   specfic operation.
+
+-->advenatge:-
+      -->code re-usabilty (write once and call it multiple times)
+
+syntax:-
+
+function  fun-name(parametrs , parametrs , .....)
+{
+     return 
+}
+fun-name(arguments , arguments , ...)
+
+return keyword
+==============
+-->it will stop the execution of the function 
+   and controller will be given to caller.
+
+-->hoisting is possible in function declaration statement
+
+eg:-
+fun-name()  -->    hoisting
+function fun-name()
+{
+
+}
+

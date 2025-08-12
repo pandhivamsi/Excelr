@@ -1,0 +1,43 @@
+browser storage in js  (prsent inside winow object)
+====================
+1)localStorage
+2)sessionStorage
+
+1)localStorage
+===============
+-->data in a localStorage stores permanentally untill someone delets it
+-->it will store upto 5mb of data.
+
+methods
+======
+1.localStorage.setItem("key" , "value")
+-->used to create a data in the localStorage.
+
+2.localStorage.getItem("key")
+-->used to fetch the data from the localStorage.
+
+3.localStorage.removeItem("key")
+-->used to delete particular data persent in localStorage.
+
+4.localStorage.clear()
+-->used to earse all the data persent in localStorage
+
+sessionStorage
+=============
+data in a sessionStorage will be deleted once the session ends
+-->it will store upto 5mb of data.
+
+methods
+======
+1.sessionStorage.setItem("key" , "value")
+-->used to create a data in the sessionStorage.
+
+2.sessionStorage.getItem("key")
+-->used to fetch the data from the sessionStorage.
+
+3.sessionStorage.removeItem("key")
+-->used to delete particular data persent in sessionStorage.
+
+4.sessionStorage.clear()
+-->used to earse all the data persent in sessionStorage
+

@@ -1,0 +1,44 @@
+Rest parameter and Spread operator
+==================================
+
+Rest parameter
+==============
+--> it a packing of data
+
+syntax:-  ...
+
+rules:-
+--> we can't create more than one rest parameter
+-->rest parameter should always written at last
+
+Spread operator
+==============
+-->unpacking of data
+
+syntax:-  ...
+
+function
+
+lhs                      ==                 rhs
+
+...                                         ...
+(rest parameter)                           (spread operator)
+
+
+de-structre
+===========
+-->used to coonvert variable into value
+
+two types
+1)objectr de-structre
+2)array de-structre
+
+1)objectr de-structre
+
+syntax:-
+        let/var/const {variable-name , ....} = object-reference
+
+2)array de-structre
+
+syntax:-
+        let/var/const [variable-name , ....] = array-reference
